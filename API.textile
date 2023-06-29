@@ -22,7 +22,7 @@ $('div.child').arrows({ from: '#parent' }).length;
 |_. Option |_. Value |_. Default |_. Example |
 |_. id | Unique html identifier given to each created element | 
 ```javascript
-'arrow'
+'arrow-' + n
 ```
  | 
 ```javascript
@@ -33,7 +33,7 @@ $('.example').arrows({
  |
 |_. class | Class name(s) given to each created element | 
 ```javascript
-'arrow'
+undefined
 ```
  | 
 ```javascript
