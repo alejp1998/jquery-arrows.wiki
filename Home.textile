@@ -6,8 +6,6 @@ h2. Demos
   src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://musclesoft.github.io/jquery-connections' />":http://musclesoft.github.io/jquery-connections/
   | *Introduction*
      Individual styling, floating, containers, interval update
-  | "<img width='120' align='left' alt='Preview'
-  src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://jsfiddle.net/og5tv2Lh/embedded/result/' />":http://jsfiddle.net/og5tv2Lh/
 
 h2. Usage
 
