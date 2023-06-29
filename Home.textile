@@ -2,10 +2,9 @@ h1. jQuery Arrows
 
 h2. Demos
 
-| "<img width='120' align='left' alt='Preview'
-  src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://alejp1998.github.io/jquery-arrows' />":http://alejp1998.github.io/jquery-arrows/
-  | *Introduction*
-     Individual styling, floating, containers, interval update
+| EXAMPLE:http://alejp1998.github.io/jquery-arrows/
+  | *Example*
+     Individual styling, draggable nodes, interval update
   |
 
 h2. Usage
