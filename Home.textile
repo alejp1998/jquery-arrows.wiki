@@ -6,6 +6,7 @@ h2. Demos
   src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://musclesoft.github.io/jquery-connections' />":http://musclesoft.github.io/jquery-connections/
   | *Introduction*
      Individual styling, floating, containers, interval update
+  |
 
 h2. Usage
 
