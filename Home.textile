@@ -11,8 +11,16 @@ h2. Usage
 <!-- Connect your elements like in this example -->
 <script>
   jQuery(document).ready(function() {
-    jQuery('#parent').arrows({ to: '.child' });
+    $().arrows({
+      within: '#svg-arrows', // Optional (container that will hold the created arrows - set to "body" if not specified)
+      id: 'arrow-html-id-tag', // Optional (for unique element identification) 
+      class: 'arrow-html-class-attribute', // Optional (for arrow class identification and styling)
+      name: 'text to display along arrow line', // Optional (no text is shown otherwise)
+      from: '#source', // MANDATORY - Any jQuery selector (allowing to choose multiple source elements at once).
+      to: '#destination' // MANDATORY - Any jQuery selector (allowing to choose multiple destination elements at once).
+    });
   });
 </script>
+
 ```
 See [[the API|API]] for a complete list of methods and options.
