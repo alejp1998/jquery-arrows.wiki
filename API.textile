@@ -20,6 +20,17 @@ $('div.child').arrows({ from: '#parent' }).length;
 ```
 
 |_. Option |_. Value |_. Default |_. Example |
+|_. id | Unique html identifier given to each created element | 
+```javascript
+'arrow'
+```
+ | 
+```javascript
+$('.example').arrows({
+  'id': 'my-very-unique-arrow'
+});
+```
+ |
 |_. class | Class name(s) given to each created element | 
 ```javascript
 'arrow'
