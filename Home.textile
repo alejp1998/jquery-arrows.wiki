@@ -2,10 +2,7 @@ h1. jQuery Arrows
 
 h2. Demos
 
-| EXAMPLE:http://alejp1998.github.io/jquery-arrows/
-  | *Example*
-     Individual styling, draggable nodes, interval update
-  |
+| "Example":http://alejp1998.github.io/jquery-arrows/  | Individual styling, draggable nodes, interval update |
 
 h2. Usage
 
