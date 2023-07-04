@@ -3,6 +3,7 @@ h1. jQuery Arrows
 h2. Demos
 
 | "Example":http://alejp1998.github.io/jquery-arrows/  | Individual styling, draggable nodes, interval update |
+| "Graph Sparrow":https://alejp1998.github.io/graph-sparrow/  | Interactive editor with force-directed graph layout using jQuery Arrows |
 
 h2. Usage
 
