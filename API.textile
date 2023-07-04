@@ -51,18 +51,6 @@ $('.example').arrows({
 });
 ```
  |
-|_. tag | The tag name for created DOM elements.
-Please note that this is a non-standard HTML element by default. | 
-```javascript
-'arrow'
-```
- | 
-```javascript
-$('.example').arrows({
-  tag: 'div'
-});
-```
- |
 |_. to | A jQuery selector.
 Connect each <code>from</code> element with each matching element. | The collection itself
  | 
